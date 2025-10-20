@@ -1,0 +1,16 @@
+FROM
+
+WORKDIR /
+
+COPY ../../
+
+#Users
+RUN useradd admin
+USER admin
+
+#Expose HTTP
+EXPOSE 80/http
+EXPOSE 443/https
+
+#Start Webserver
+CMD ["apachectl","start"]
