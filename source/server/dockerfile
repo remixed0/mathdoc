@@ -3,6 +3,7 @@ FROM
 WORKDIR /
 
 COPY ../../
+RUN apt-get install 
 
 #Users
 RUN useradd admin
